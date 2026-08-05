@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📝 TO-DO LIST</h1>
+
+    <div class="form">
+
+        <input type="text" id="taskName" placeholder="Task Name">
+
+        <textarea id="description" placeholder="Description"></textarea>
+
+        <div class="row">
+
+            <input type="date" id="dueDate">
+
+            <select id="status">
+                <option>Pending</option>
+                <option>In Progress</option>
+                <option>Completed</option>
+            </select>
+
+        </div>
+
+        <button id="submitBtn" onclick="addTask()">Add Task</button>
+        <button type="button" id="cancelEditBtn" class="secondary-btn" onclick="cancelEdit()" style="display:none;">Cancel Edit</button>
+
+    </div>
+
+    <div class="table-box">
+
+        <div class="table-title">
+            📋 My Tasks
+        </div>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Task</th>
+                    <th>Description</th>
+                    <th>Due Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="taskTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
